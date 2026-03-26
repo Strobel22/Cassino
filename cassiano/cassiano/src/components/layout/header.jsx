@@ -9,7 +9,7 @@ export default function Header({ user, balance, onLogout }) {
   return (
     <header className="header">
       <div>
-        <h1 className="logo">Royal React Casino</h1>
+        <h1 className="logo"><center>Royal Cassino</center></h1>
         <p className="subtitle">Mesa de Blackjack</p>
       </div>
 

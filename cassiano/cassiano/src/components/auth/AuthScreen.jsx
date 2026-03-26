@@ -40,7 +40,7 @@ export default function AuthScreen({ onLoginSuccess }) {
   return (
     <div className="auth-container">
       <div className="auth-box">
-        <h1>Royal React Casino</h1>
+        <h1>Royal Cassino</h1>
 
         <div className="tabs">
           <button
